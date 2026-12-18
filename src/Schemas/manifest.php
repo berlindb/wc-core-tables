@@ -43,5 +43,6 @@ return array(
 	'TaxRateClasses' => 'wc_tax_rate_classes',
 	'TaxRateLocations' => 'woocommerce_tax_rate_locations',
 	'TaxRates' => 'woocommerce_tax_rates',
+	'UcpIdempotencyKeys' => 'wc_ucp_idempotency_keys',
 	'Webhooks' => 'wc_webhooks',
 );
