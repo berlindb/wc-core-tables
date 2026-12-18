@@ -39,6 +39,8 @@ class StockNotifications extends Schema {
 
 	/** @var array<int, array<string, mixed>> */
 	public $indexes = array(
+			array( 'type' => 'key', 'name' => 'date_created', 'columns' => array( 'date_created_gmt' ) ),
+			array( 'type' => 'key', 'name' => 'date_notified', 'columns' => array( 'date_notified_gmt' ) ),
 			array( 'type' => 'key', 'name' => 'email_lookup', 'columns' => array( 'user_email', 'product_id', 'status' ) ),
 			array( 'type' => 'primary', 'columns' => array( 'id' ) ),
 			array( 'type' => 'key', 'name' => 'product_status_attempt', 'columns' => array( 'product_id', 'status', 'date_last_attempt_gmt', 'id' ) ),
